@@ -1,2 +1,2 @@
 # educationhub
-Vighnesh Project
+Freelance Project for a UK client.
